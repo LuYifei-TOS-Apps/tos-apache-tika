@@ -1,0 +1,33 @@
+{
+  "id": "apache-tika",
+  "recipe": "apache-tika-v1",
+  "version": "4.2.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-apache-tika#readme",
+  "official": "https://tika.apache.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Apache Tika",
+      "auth": "Apache Software Foundation",
+      "descript": "Extract text and metadata from documents over HTTP on your NAS.",
+      "important": "Use TCP port 19150 on a trusted network. Restrict access to authorized callers.",
+      "release_note": "Initial TOS package for Apache Tika Server 4.2.0."
+    },
+    "zh-cn": {
+      "name": "Apache Tika",
+      "auth": "Apache Software Foundation",
+      "descript": "通过 NAS 上的 HTTP 接口提取文档文本和元数据。",
+      "important": "请在可信网络内使用 TCP 19150 端口，仅允许授权客户端访问。",
+      "release_note": "Apache Tika Server 4.2.0 的首个 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Apache Tika",
+      "auth": "Apache Software Foundation",
+      "descript": "透過 NAS 上的 HTTP 介面擷取文件文字和中繼資料。",
+      "important": "請在可信網絡內使用 TCP 19150 連接埠，僅允許獲授權的用戶端存取。",
+      "release_note": "Apache Tika Server 4.2.0 的首個 TOS 安裝套件。"
+    }
+  }
+}
